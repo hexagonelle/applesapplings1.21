@@ -1,10 +1,16 @@
 {
   "values": {
+    "applesaplings:apple_log": {
+      "stripped_block": "applesaplings:stripped_apple_log"
+    },
     "applesaplings:apple_wood": {
-      "stripped_block": "stripped_apple_wood"
+      "stripped_block": "applesaplings:stripped_apple_wood"
+    },
+    "applesaplings:orange_log": {
+      "stripped_block": "applesaplings:stripped_orange_log"
     },
     "applesaplings:orange_wood": {
-      "stripped_block": "stripped_orange_wood"
+      "stripped_block": "applesaplings:stripped_orange_wood"
     }
   }
 }

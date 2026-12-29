@@ -1,9 +1,9 @@
 package net.hexagonelle.applesaplings.datagen;
 
 import net.hexagonelle.applesaplings.AppleSaplings;
-import net.hexagonelle.applesaplings.content.ModBlockTagsProvider;
-import net.hexagonelle.applesaplings.content.ModItemTagsProvider;
-import net.hexagonelle.applesaplings.content.ModRecipeProvider;
+import net.hexagonelle.applesaplings.datagen.providers.ModBlockTagsProvider;
+import net.hexagonelle.applesaplings.datagen.providers.ModItemTagsProvider;
+import net.hexagonelle.applesaplings.datagen.providers.ModRecipeProvider;
 import net.hexagonelle.applesaplings.datagen.providers.*;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -63,8 +63,6 @@ public class DataGenerators {
 			event.includeClient(),
 			new ModDataMapProvider(packOutput,lookupProvider)
 		);
-
-
 		generator.addProvider(
 			event.includeServer(),
 			new ModGlobalLootModifierProvider(packOutput, lookupProvider)

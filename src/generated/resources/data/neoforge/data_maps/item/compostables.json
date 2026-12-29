@@ -1,0 +1,10 @@
+{
+  "values": {
+    "applesaplings:apple_sapling": {
+      "chance": 0.3
+    },
+    "applesaplings:orange_sapling": {
+      "chance": 0.3
+    }
+  }
+}

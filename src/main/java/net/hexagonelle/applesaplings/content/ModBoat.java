@@ -24,17 +24,12 @@ import static net.hexagonelle.applesaplings.content.registers.ItemRegistry.ITEM_
 public class ModBoat extends Boat {
 
 	public @NotNull Item getDropItem() {
-//		return getModVariant().boatItem.get();
 		return ITEM_MAP.get(getModVariant().name + "_boat").get();
 	}
 
 	public enum Type implements StringRepresentable {
 		APPLE("apple"),
 		ORANGE("orange");
-
-
-
-
 
 		public final String name;
 		private final Supplier<Block> planksSupplier;
@@ -46,8 +41,6 @@ public class ModBoat extends Boat {
 		Type(String woodTypeId){
 
 			Supplier<Block> planks = BLOCK_MAP.get(woodTypeId + "_planks");
-//			Supplier<Item> boatItem = ITEM_MAP.get(woodTypeId + "_boat");
-//			Supplier<Item> chestBoatItem = ITEM_MAP.get(woodTypeId + "_chest_boat");
 
 			Supplier<Item> boatItem = () -> Items.AIR;
 			Supplier<Item> chestBoatItem = () -> Items.AIR;

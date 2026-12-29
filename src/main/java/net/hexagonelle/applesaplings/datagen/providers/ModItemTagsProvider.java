@@ -1,6 +1,8 @@
-package net.hexagonelle.applesaplings.content;
+package net.hexagonelle.applesaplings.datagen.providers;
 
 import net.hexagonelle.applesaplings.AppleSaplings;
+import net.hexagonelle.applesaplings.content.ModBlockTags;
+import net.hexagonelle.applesaplings.content.ModItemTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
